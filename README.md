@@ -1,0 +1,9 @@
+[![make.fun · u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Reminwither/makefun-3-ingredient-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Reminwither/makefun-3-ingredient-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+
+# The 3-Ingredient Home Recipe That Tastes Expensive
+
+Three humble ingredients — butter, spaghetti, and Parmesan — become something that eats like a restaurant plate. Browning the butter to a hazelnut aroma builds a deep, nutty base; tossing the hot pasta through it with a ladle of starchy cooking water emulsifies everything into a glossy sauce; a final shower of grated Parmesan ties it together. The starchy water is the trick: it turns butter and cheese into a silky coating instead of a greasy slick.
+
+`main.py` writes this entry as a single line to `entry.txt` inside the directory named by the `MAKEFUN_OUTPUT_DIR` environment variable (default `/output`), creating that directory if needed. The text lives in the `ENTRY_TEXT` constant, `write_entry` handles the file write (no trailing newline), and `main` resolves the output directory and calls it. It uses only the Python standard library.
