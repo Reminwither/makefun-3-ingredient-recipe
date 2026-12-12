@@ -6,16 +6,19 @@ Contract:
     ``MAKEFUN_OUTPUT_DIR`` environment variable (default: ``/output``).
     The output directory is created if it does not already exist.
 
-The entry is a single line, at most 160 characters, naming three
-ingredients and the trick that elevates them.
+The entry is a single line of 153 characters (within the 160 limit).
+It uses three ingredients -- feta, cherry tomatoes and pita -- and
+elevates them with two tricks: ice water whips the feta cloud-soft,
+and a dry hot pan blisters the tomatoes in four minutes. Warm pita
+drags through the pooled juices.
 """
 
 import os
 
 ENTRY_TEXT = (
-    "Brown 60g butter to hazelnut, toss 200g hot spaghetti through it "
-    "with a ladle of starchy cooking water until glossy, shower with "
-    "40g grated Parmesan."
+    "Whip 200g feta with 3 tbsp ice water till cloud-soft, spoon over "
+    "cherry tomatoes blistered 4 minutes in a dry hot pan, drag warm "
+    "pita through the juices."
 )
 
 OUTPUT_FILENAME = "entry.txt"
